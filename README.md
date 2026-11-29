@@ -13,7 +13,8 @@ Uygulamada garajdaki motosikletler kaydedilir, her motosiklet için bakım geçm
 - Kategoriler: yağ değişimi, filtre, zincir, dişli, fren, lastik, genel servis
 - Gerçek kayıtlardan hesaplanan özet: bakım sayısı, toplam maliyet, son bakım, son bakım kilometresi
 - Girdi doğrulama: negatif kilometre ve maliyet, boş model, ileri tarihli bakım ve gelecekteki model yılı reddedilir; hatalar Türkçe gösterilir
-- Seçilen motosikletin markasına göre değişen tema (renk, şerit bandı, başlık yazısı, şematik çizim)
+- Seçilen motosikletin markasına göre değişen tema (renk, şerit bandı, başlık yazısı) ve gövde tipine göre değişen ayrıntılı şematik çizim (motor, şasi, süspansiyon, jant, fren diski, zincir, egzoz)
+- Silme işlemleri için onay penceresi
 - Seçim tarayıcıda hatırlanır; `/?motosiklet=3` adresiyle doğrudan bir motosiklet açılabilir
 - Arayüz ve REST API aynı veri kaynağını kullanır
 
@@ -136,11 +137,13 @@ Paketler:
 
 ## Ekran görüntüleri
 
-| Bakım özeti ve servis geçmişi | Marka teması (BMW Motorrad) | Mobil (390 px) |
+| Marka teması (BMW Motorrad, adventure) | Marka teması (Husqvarna, enduro) | Mobil (390 px) |
 |---|---|---|
-| ![Özet](docs/ekran-goruntuleri/ozet-ve-servis-gecmisi.jpg) | ![BMW teması](docs/ekran-goruntuleri/tema-bmw.jpg) | ![Mobil](docs/ekran-goruntuleri/mobil-ducati.png) |
+| ![BMW teması](docs/ekran-goruntuleri/tema-bmw.jpg) | ![Husqvarna teması](docs/ekran-goruntuleri/tema-husqvarna.jpg) | ![Mobil](docs/ekran-goruntuleri/mobil-ducati.png) |
 
-Görüntülerdeki motosiklet ve bakım kayıtları test için girilmiş örnek verilerdir.
+BMW Motorrad ve Husqvarna görüntülerindeki kayıtlar «Örnek kayıt» adıyla girilmiş örnek verilerdir. Motor hacmi ve kilometre değerleri kullanıcı girişidir, üretici teknik verisi değildir.
+
+Şematik çizimler (beş gövde tipi): [naked](docs/cizim-naked.svg) · [spor](docs/cizim-sport.svg) · [adventure](docs/cizim-adventure.svg) · [enduro](docs/cizim-enduro.svg) · [klasik](docs/cizim-classic.svg)
 
 Veri akışı: [docs/veri-akisi.svg](docs/veri-akisi.svg) · Veritabanı tabloları: [docs/er-diyagrami.svg](docs/er-diyagrami.svg)
 

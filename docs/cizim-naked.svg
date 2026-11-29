@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 26 566 320" role="img" aria-label="Şematik motosiklet yan görünüş çizimi">
+        <style>{ display: block; width: 100%; max-width: 570px; height: auto; margin: 0 auto; }
+
+.d-axis { stroke: #4A4946; stroke-width: 0.7; stroke-dasharray: 10 4 2 4; }
+.d-ground { stroke: #141414; stroke-width: 1; }
+.d-tire { fill: #141414; }
+.d-rim-face { fill: #FBFAF6; }
+.d-rim { fill: none; stroke: #141414; stroke-width: 1.6; }
+.d-rim-lip { fill: none; stroke: #141414; stroke-width: 0.8; }
+.d-spoke { stroke: #4A4946; stroke-width: 0.7; }
+.d-spoke-cast { fill: none; stroke: #141414; stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; }
+.d-disc { fill: #D9D5CA; stroke: #141414; stroke-width: 1.2; }
+.d-disc-track { fill: none; stroke: #4A4946; stroke-width: 0.6; }
+.d-disc-hole { fill: #141414; }
+.d-carrier { fill: #FBFAF6; stroke: #141414; stroke-width: 1; }
+.d-caliper { fill: #3A3936; stroke: #141414; stroke-width: 1; }
+.d-sprocket { fill: #B9B4A7; stroke: #141414; stroke-width: 0.9; }
+.d-hole { fill: #FBFAF6; stroke: #141414; stroke-width: 0.8; }
+.d-hub { fill: #D9D5CA; stroke: #141414; stroke-width: 1.2; }
+.d-axle { fill: #141414; }
+.d-chain { fill: none; stroke: #141414; stroke-width: 2.6; stroke-dasharray: 2.2 1.1; }
+.d-swingarm { fill: #D9D5CA; stroke: #141414; stroke-width: 1.6; stroke-linejoin: round; }
+.d-adjuster { fill: #3A3936; }
+.d-shock-body { fill: #3A3936; stroke: #141414; stroke-width: 1; }
+.d-spring { fill: none; stroke: #F36F21; stroke-width: 2.4; stroke-linejoin: round; }
+.d-tube { stroke: #141414; stroke-width: 3.4; stroke-linecap: round; }
+.d-tube-path { fill: none; stroke: #141414; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.d-node { fill: #141414; }
+.d-tube-thin { stroke: #141414; stroke-width: 2.4; stroke-linecap: round; }
+.d-plate, .d-beam { fill: #D9D5CA; stroke: #141414; stroke-width: 1.6; stroke-linejoin: round; }
+.d-engine { fill: #D9D5CA; stroke: #141414; stroke-width: 1.6; stroke-linejoin: round; }
+.d-engine-dark { fill: #B9B4A7; stroke: #141414; stroke-width: 1.2; }
+.d-cylinder { fill: #E7E3D8; stroke: #141414; stroke-width: 1.4; }
+.d-fin { stroke: #141414; stroke-width: 0.9; }
+.d-head-cover { fill: #D9D5CA; stroke: #141414; stroke-width: 1.3; }
+.d-cam { fill: #3A3936; stroke: #141414; stroke-width: 1; }
+.d-cover { fill: #FBFAF6; stroke: #141414; stroke-width: 1.2; }
+.d-cover-inner { fill: none; stroke: #4A4946; stroke-width: 0.6; }
+.d-bolt { fill: #141414; }
+.d-pipe-outer { fill: none; stroke: #141414; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.d-pipe-inner { fill: none; stroke: #D9D5CA; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.d-muffler { fill: #D9D5CA; stroke: #141414; stroke-width: 1.4; stroke-linejoin: round; }
+.d-endcap { fill: #3A3936; }
+.d-head { fill: #3A3936; }
+.d-clamp { fill: #D9D5CA; stroke: #141414; stroke-width: 1.1; }
+.d-fork-outer { fill: #3A3936; stroke: #141414; stroke-width: 1; }
+.d-fork-inner { fill: #FBFAF6; stroke: #141414; stroke-width: 1.1; }
+.d-fork-slider { fill: #D9D5CA; stroke: #141414; stroke-width: 1.1; }
+.d-axle-lug { fill: #3A3936; }
+.d-acc { fill: #F36F21; stroke: #141414; stroke-width: 1.6; stroke-linejoin: round; }
+.d-acc-stripe { fill: #F36F21; }
+.d-acc-line { fill: none; stroke: #111111; stroke-width: 2; }
+.d-paper, .d-fairing { fill: #FBFAF6; stroke: #141414; stroke-width: 1.6; stroke-linejoin: round; }
+.d-seat { fill: #141414; stroke: #141414; stroke-width: 1; stroke-linejoin: round; }
+.d-stitch { fill: none; stroke: #E7E3D8; stroke-width: 0.7; stroke-dasharray: 2 2; }
+.d-cap { fill: #D9D5CA; stroke: #141414; stroke-width: 1; }
+.d-badge { fill: #FBFAF6; stroke: #141414; stroke-width: 1; }
+.d-glass { fill: #E7E3D8; stroke: #141414; stroke-width: 1.1; opacity: 0.9; }
+.d-light { fill: #FFFFFF; stroke: #141414; stroke-width: 1.2; }
+.d-light-ring { fill: none; stroke: #141414; stroke-width: 1.4; }
+.d-tail-light { fill: #B3261E; stroke: #141414; stroke-width: 0.8; }
+.d-radiator { fill: #B9B4A7; stroke: #141414; stroke-width: 1.2; }
+.d-mirror { fill: #3A3936; }
+.d-bar { fill: none; stroke: #141414; stroke-width: 3.4; stroke-linecap: round; }
+.d-grip { fill: none; stroke: #3A3936; stroke-width: 5.5; stroke-linecap: round; }
+.d-guard { fill: none; stroke: #141414; stroke-width: 2.6; stroke-linecap: round; }
+.d-crashbar { fill: none; stroke: #141414; stroke-width: 3; stroke-linecap: round; }
+.d-fender { fill: none; stroke: #141414; stroke-width: 3; stroke-linecap: round; }
+.d-fender-band { fill: none; stroke: #F36F21; stroke-width: 7; stroke-linecap: butt; }
+.d-peg { fill: #3A3936; }
+.d-ink, .d-ink-fill { fill: #141414; }
+.d-line { fill: none; stroke: #141414; stroke-width: 3; stroke-linecap: round; }
+.d-line-heavy { fill: none; stroke: #141414; stroke-width: 4; stroke-linecap: round; }
+.d-line-thin { fill: none; stroke: #141414; stroke-width: 1.6; stroke-linecap: round; }
+.d-hair { fill: none; stroke: #141414; stroke-width: 0.8; }
+.d-hair-light { fill: none; stroke: #111111; stroke-width: 1; opacity: 0.7; }
+.d-dim, .d-leader { fill: none; stroke: #141414; stroke-width: 1; }
+.d-arrow, .d-callout { fill: #141414; }
+.d-label { font: 600 10px Menlo, monospace; letter-spacing: 0.12em; fill: #4A4946; }
+.d-note { font: 600 12px Menlo, monospace; letter-spacing: 0.06em; fill: #141414; }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 z" class="d-arrow"/></marker></defs>
+        <line class="d-axis" x1="72" y1="232" x2="554" y2="232"/><line class="d-axis" x1="150" y1="148" x2="150" y2="316"/><line class="d-axis" x1="476" y1="148" x2="476" y2="316"/><line class="d-ground" x1="44" y1="290" x2="604" y2="290"/><circle class="d-tire" cx="150" cy="232" r="58"/><circle class="d-rim-face" cx="150" cy="232" r="49.9"/><circle class="d-rim" cx="150" cy="232" r="49.9"/><circle class="d-rim-lip" cx="150" cy="232" r="46.4"/><path class="d-spoke-cast" d="M150 222.1 L150 203 L140.4 186.6 M150 203 L159.6 186.6"/><path class="d-spoke-cast" d="M159.4 229 L177.6 223 L190.2 208.8 M177.6 223 L196.1 227.1"/><path class="d-spoke-cast" d="M155.8 240 L167 255.5 L184.5 263 M167 255.5 L168.9 274.4"/><path class="d-spoke-cast" d="M144.2 240 L133 255.5 L131.1 274.4 M133 255.5 L115.5 263"/><path class="d-spoke-cast" d="M140.6 229 L122.4 223 L103.9 227.1 M122.4 223 L109.8 208.8"/><polygon class="d-sprocket" points="169.7,232 172.3,233.7 169.5,234.9 171.8,237 168.8,237.8 170.8,240.2 167.8,240.6 169.3,243.2 166.3,243.1 167.5,245.9 164.5,245.4 165.2,248.4 162.3,247.4 162.6,250.4 159.9,249.1 159.7,252.1 157.2,250.4 156.6,253.3 154.4,251.2 153.3,254.1 151.5,251.7 150,254.3 148.5,251.7 146.7,254.1 145.6,251.2 143.4,253.3 142.8,250.4 140.3,252.1 140.1,249.1 137.4,250.4 137.7,247.4 134.8,248.4 135.5,245.4 132.5,245.9 133.7,243.1 130.7,243.2 132.2,240.6 129.2,240.2 131.2,237.8 128.2,237 130.5,234.9 127.7,233.7 130.3,232 127.7,230.3 130.5,229.1 128.2,227 131.2,226.2 129.2,223.8 132.2,223.4 130.7,220.8 133.7,220.9 132.5,218.1 135.5,218.6 134.8,215.6 137.7,216.6 137.4,213.6 140.1,214.9 140.3,211.9 142.8,213.6 143.4,210.7 145.6,212.8 146.7,209.9 148.5,212.3 150,209.7 151.5,212.3 153.3,209.9 154.4,212.8 156.6,210.7 157.2,213.6 159.7,211.9 159.9,214.9 162.6,213.6 162.3,216.6 165.2,215.6 164.5,218.6 167.5,218.1 166.3,220.9 169.3,220.8 167.8,223.4 170.8,223.8 168.8,226.2 171.8,227 169.5,229.1 172.3,230.3"/><circle class="d-carrier" cx="150" cy="232" r="12.2"/><circle class="d-hole" cx="165.4" cy="232" r="2.4"/><circle class="d-hole" cx="154.8" cy="246.6" r="2.4"/><circle class="d-hole" cx="137.6" cy="241" r="2.4"/><circle class="d-hole" cx="137.6" cy="223" r="2.4"/><circle class="d-hole" cx="154.8" cy="217.4" r="2.4"/><circle class="d-hub" cx="150" cy="232" r="7"/><circle class="d-axle" cx="150" cy="232" r="3.2"/><path class="d-chain" d="M150 211 L302 204"/><path class="d-chain" d="M150 253 L302 220"/><circle class="d-sprocket" cx="302" cy="212" r="8"/><polygon class="d-swingarm" points="286.3,198.1 149,226.1 151,237.9 289.7,217.9"/><line class="d-hair" x1="275.3" y1="200.4" x2="168.2" y2="222.2"/><polygon class="d-adjuster" points="167,224.5 155.1,226.5 156.7,235.4 168.5,233.3"/><circle class="d-cover" cx="288" cy="208" r="7"/><circle class="d-bolt" cx="288" cy="208" r="2.4"/><polygon class="d-shock-body" points="269.4,211 285.4,157 278.6,155 262.6,209"/><path class="d-spring" d="M270 196.5 L277.9 196.1 L264.3 189.4 L279.4 191.2 L265.8 184.4 L280.9 186.2 L267.2 179.4 L282.4 181.2 L268.7 174.4 L283.8 176.2 L270.2 169.4 L285.3 171.2 L271.7 164.5 L279.6 164.1"/><circle class="d-bolt" cx="282" cy="156" r="2.2"/><line class="d-tube-thin" x1="294" y1="174" x2="192" y2="112"/><line class="d-tube-thin" x1="282" y1="202" x2="204" y2="124"/><line class="d-tube" x1="406" y1="114" x2="350" y2="144"/><line class="d-tube" x1="350" y1="144" x2="294" y2="174"/><line class="d-tube" x1="422.5" y1="140.3" x2="361.8" y2="175.7"/><line class="d-tube" x1="361.8" y1="175.7" x2="296" y2="214"/><line class="d-tube" x1="422.5" y1="140.3" x2="350" y2="144"/><line class="d-tube" x1="350" y1="144" x2="361.8" y2="175.7"/><line class="d-tube" x1="361.8" y1="175.7" x2="294" y2="174"/><line class="d-tube" x1="406" y1="114" x2="422.5" y2="140.3"/><circle class="d-node" cx="406" cy="114" r="2.4"/><circle class="d-node" cx="422.5" cy="140.3" r="2.4"/><circle class="d-node" cx="350" cy="144" r="2.4"/><circle class="d-node" cx="361.8" cy="175.7" r="2.4"/><circle class="d-node" cx="294" cy="174" r="2.4"/><circle class="d-node" cx="296" cy="214" r="2.4"/><polygon class="d-plate" points="276,170 304,168 306,220 278,224"/><polygon class="d-engine" points="284,196 322,184 376,186 390,210 380,236 306,242 282,222"/><polygon class="d-engine-dark" points="310,240 368,236 362,248 316,250"/><polygon class="d-cylinder" points="365.7,199.4 387.4,154.3 355.6,137.4 330.3,180.6"/><line class="d-fin" x1="369.8" y1="187.4" x2="338" y2="170.5"/><line class="d-fin" x1="375.6" y1="176.4" x2="343.8" y2="159.5"/><line class="d-fin" x1="381.5" y1="165.3" x2="349.7" y2="148.4"/><polygon class="d-head-cover" points="390.9,156.2 397.5,143.8 358.6,123.2 352,135.5"/><polygon class="d-cam" points="394.8,142.4 399,134.5 365.5,116.6 361.3,124.6"/><circle class="d-bolt" cx="392.5" cy="136.1" r="1.5"/><circle class="d-bolt" cx="367.8" cy="122.9" r="1.5"/><ellipse class="d-cover" cx="328" cy="216" rx="21" ry="15"/><ellipse class="d-cover-inner" cx="330" cy="216" rx="15" ry="10"/><circle class="d-bolt" cx="345.4" cy="220.4" r="1.1"/><circle class="d-bolt" cx="335.8" cy="227.6" r="1.1"/><circle class="d-bolt" cx="321.7" cy="228" r="1.1"/><circle class="d-bolt" cx="311.2" cy="221.4" r="1.1"/><circle class="d-bolt" cx="310.6" cy="211.6" r="1.1"/><circle class="d-bolt" cx="320.2" cy="204.4" r="1.1"/><circle class="d-bolt" cx="334.3" cy="204" r="1.1"/><circle class="d-bolt" cx="344.8" cy="210.6" r="1.1"/><polygon class="d-cover" points="284,202 302,196 306,218 288,222"/><circle class="d-bolt" cx="294" cy="208" r="1.2"/><circle class="d-bolt" cx="298" cy="216" r="1.2"/><path class="d-hair" d="M364 202 L378 204 L382 226"/><path class="d-pipe-outer" d="M356.2 129.8 C382.2 145.8 388 252 354 254"/><path class="d-pipe-inner" d="M356.2 129.8 C382.2 145.8 388 252 354 254"/><polygon class="d-muffler" points="356,248 300,252 296,264 352,262"/><polygon class="d-endcap" points="300,252 292,254 290,262 296,264"/><path class="d-paper" d="M236 122 L186 106 L180 112 L206 130 Z"/><path class="d-tail-light" d="M186 106 L180 112 L176 110 L182 104 Z"/><path class="d-seat" d="M238 128 L306 124 L310 136 L236 142 Z"/><path class="d-seat" d="M210 118 L240 126 L236 138 L206 128 Z"/><path class="d-stitch" d="M244 133 L304 129"/><path class="d-acc" d="M300 118 C330 98, 388 94, 404 112 L408 142 C372 152, 330 154, 308 150 Z"/><ellipse class="d-cap" cx="352" cy="102" rx="9" ry="2.6"/><path class="d-hair-light" d="M318 146 Q332 128 362 132"/><path class="d-radiator" d="M386 148 L402 146 L404 204 L388 206 Z"/><path class="d-hair" d="M388 156 L403 154 M388 164 L403 162 M388 172 L403 170 M388 180 L404 178 M388 188 L404 186 M389 196 L404 194"/><path class="d-acc" d="M398 132 L424 150 L410 188 L392 160 Z"/><path class="d-glass" d="M420 118 L442 110 L446 122 L426 128 Z"/><circle class="d-light" cx="432" cy="136" r="12"/><circle class="d-light-ring" cx="432" cy="136" r="8"/><path class="d-bar" d="M404 110 L400 94 M384 92 L420 88"/><path class="d-grip" d="M384 92 L394 91"/><path class="d-line-thin" d="M412 90 L408 76"/><ellipse class="d-mirror" cx="407" cy="73" rx="9" ry="4"/><path class="d-fender" d="M430 196 C444 180, 480 172, 506 186"/><polygon class="d-peg" points="275.6,219.5 261.6,221.5 262.4,226.5 276.4,224.5"/><path class="d-line-thin" d="M268 223 L254 212"/><circle class="d-tire" cx="476" cy="232" r="58"/><circle class="d-rim-face" cx="476" cy="232" r="49.9"/><circle class="d-rim" cx="476" cy="232" r="49.9"/><circle class="d-rim-lip" cx="476" cy="232" r="46.4"/><path class="d-spoke-cast" d="M476 222.1 L476 203 L466.4 186.6 M476 203 L485.6 186.6"/><path class="d-spoke-cast" d="M485.4 229 L503.6 223 L516.2 208.8 M503.6 223 L522.1 227.1"/><path class="d-spoke-cast" d="M481.8 240 L493 255.5 L510.5 263 M493 255.5 L494.9 274.4"/><path class="d-spoke-cast" d="M470.2 240 L459 255.5 L457.1 274.4 M459 255.5 L441.5 263"/><path class="d-spoke-cast" d="M466.6 229 L448.4 223 L429.9 227.1 M448.4 223 L435.8 208.8"/><circle class="d-disc" cx="476" cy="232" r="30.2"/><circle class="d-disc-track" cx="476" cy="232" r="24.2"/><circle class="d-disc-hole" cx="503" cy="232" r="1.2"/><circle class="d-disc-hole" cx="501.3" cy="241.2" r="1.2"/><circle class="d-disc-hole" cx="496.7" cy="249.3" r="1.2"/><circle class="d-disc-hole" cx="489.5" cy="255.3" r="1.2"/><circle class="d-disc-hole" cx="480.7" cy="258.6" r="1.2"/><circle class="d-disc-hole" cx="471.3" cy="258.6" r="1.2"/><circle class="d-disc-hole" cx="462.5" cy="255.3" r="1.2"/><circle class="d-disc-hole" cx="455.3" cy="249.3" r="1.2"/><circle class="d-disc-hole" cx="450.7" cy="241.2" r="1.2"/><circle class="d-disc-hole" cx="449" cy="232" r="1.2"/><circle class="d-disc-hole" cx="450.7" cy="222.8" r="1.2"/><circle class="d-disc-hole" cx="455.3" cy="214.7" r="1.2"/><circle class="d-disc-hole" cx="462.5" cy="208.7" r="1.2"/><circle class="d-disc-hole" cx="471.3" cy="205.4" r="1.2"/><circle class="d-disc-hole" cx="480.7" cy="205.4" r="1.2"/><circle class="d-disc-hole" cx="489.5" cy="208.7" r="1.2"/><circle class="d-disc-hole" cx="496.7" cy="214.7" r="1.2"/><circle class="d-disc-hole" cx="501.3" cy="222.8" r="1.2"/><circle class="d-carrier" cx="476" cy="232" r="18.6"/><circle class="d-bolt" cx="492.1" cy="241.3" r="1.6"/><circle class="d-bolt" cx="476" cy="250.6" r="1.6"/><circle class="d-bolt" cx="459.9" cy="241.3" r="1.6"/><circle class="d-bolt" cx="459.9" cy="222.7" r="1.6"/><circle class="d-bolt" cx="476" cy="213.4" r="1.6"/><circle class="d-bolt" cx="492.1" cy="222.7" r="1.6"/><polygon class="d-caliper" points="454.8,232 462.1,214.9 452.2,210.1 443.1,226.3"/><circle class="d-bolt" cx="451.4" cy="220.5" r="1.8"/><circle class="d-hub" cx="476" cy="232" r="7"/><circle class="d-axle" cx="476" cy="232" r="3.2"/><polygon class="d-head" points="401.9,111.9 418.3,141.7 430.6,134.9 414.2,105.1"/><polygon class="d-clamp" points="410.9,105.3 388.1,117.8 391.4,123.9 414.2,111.4"/><polygon class="d-clamp" points="425.8,132.4 401.3,145.9 405.6,153.8 430.1,140.3"/><polygon class="d-fork-outer" points="389.4,114.9 434.9,182.5 445.6,175.2 400.1,107.6"/><polygon class="d-fork-inner" points="436.5,181.4 472.3,234.5 479.7,229.5 444,176.4"/><line class="d-hair" x1="441.7" y1="181.5" x2="469.3" y2="219.7"/><polygon class="d-axle-lug" points="463.2,225.3 471.9,241.1 485.9,233.4 477.2,217.6"/><line class="d-dim" x1="150" y1="310" x2="476" y2="310" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text class="d-label" x="313" y="304" text-anchor="middle">AKS MESAFESİ — ŞEMATİK</text><polyline class="d-leader" points="314,216 314,334 566,334"/><circle class="d-callout" cx="314" cy="216" r="3"/><text class="d-note" x="566" y="329" text-anchor="end">① MOTOR 000 cc</text><polyline class="d-leader" points="150,174 150,40 300,40"/><circle class="d-callout" cx="150" cy="174" r="3"/><text class="d-note" x="306" y="44">② 00.000 KM</text>
+    </svg>

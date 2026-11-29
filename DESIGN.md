@@ -27,7 +27,9 @@ Seçilen yön A oldu. B'den yalnızca üst kısımdaki ince eğik şerit bandı 
 - **Izgara:** Solda sabit genişlikli "01 Garaj" sütunu, sağda aktif motosiklet. Bölümler 01–05 olarak numaralandı ve her bölüm 2 px'lik koyu bir çizgiyle başlar.
 - **Biçim:** Kare köşeler, gölge yok, kart yok. Ayrımlar 1 px ince çizgilerle yapılır.
 - **Renk:** Zemin sıcak kâğıt tonu (#F2F0EA), metin neredeyse siyah (#141414). Marka rengi yalnızca vurgu olarak kullanılır: şerit bandı, depo dolgusu, bölüm numaraları, birincil düğmenin alt çizgisi, kategori etiketinin sol çizgisi.
-- **Şematik çizim:** Her markaya bir gövde tipi atanır (naked, spor, adventure, enduro, klasik). Çizim parametrik SVG olarak üretilir; eksen çizgileri, aks mesafesi ölçü çizgisi ve motor hacmi ile kilometreyi gösteren açıklama okları içerir. Çizimin gerçek modeli temsil etmediği altında yazar.
+- **Şematik çizim (2. sürüm):** Her markaya bir gövde tipi atanır (naked, spor, adventure, enduro, klasik). Çizim `drawing.js` içinde parametrik SVG olarak üretilir ve motosikletin sol yanını gösterir (zincir bu taraftadır). Gövde tipine göre değişen parçalar: şasi (trellis, kiriş, çift beşik), motor (sıralı, paralel ikili, boxer, tek silindir, hava soğutmalı klasik) ve kanatçıklar, ön çatal (ters veya klasik) ve maşalar, arka amortisör (tek veya çift, yay marka renginde), jant (döküm Y kollu veya telli), fren diski (delikli, papatya, düz) ve kaliper, zincir ve dişliler, egzoz manifoldu ve susturucu, depo kapağı ve diz girintisi. Eksen çizgileri, aks mesafesi ölçü çizgisi ve motor hacmi ile kilometreyi gösteren açıklama okları korunur. Altında «gerçek modeli temsil etmez» notu yazar.
+- **Plaka yerleşimi:** Motosiklet bilgileri solda, çizim sağdadır. Çizimin en büyük genişliği 760 px'ten 570 px'e indirildi (yaklaşık %25); böylece bakım özeti masaüstünde ilk ekrana girer. 1240 px altında çizim bilgilerin altına, 640 px altında tek sütuna geçer.
+- **Kullanıcı verisi notu:** Bilgi tablosunun altında «Değerler kullanıcı tarafından girilmiştir; üretici teknik verisi değildir» yazar.
 - **Marka adı:** Logo kullanılmaz. Marka adı düz metin olarak, temaya göre harf aralığı ve eğimi değişen büyük başlıkla yazılır. Türkçe büyük harf kuralı "Triumph"ı "TRİUMPH" yapacağı için marka adı İngilizce dil etiketiyle büyütülür; "Diğer" Türkçe kalır.
 - **MotoLog işareti:** Altıgen cıvata başı içinde servis defteri satırları. Tüm temalarda aynı kalır.
 
@@ -73,7 +75,7 @@ Mobilde (480 px altı) tek sütuna geçilir, aktif motosiklet üstte gösterilir
 
 ## Araçlar
 
-- Arayüz HTML, CSS ve SVG ile elle yazıldı; çizimler `drawing.js` içinde parametrik olarak üretilir.
+- Arayüz HTML, CSS ve SVG ile elle yazıldı; çizimler `drawing.js` içinde parametrik olarak üretilir. Beş gövde tipi bağımsız SVG olarak da `docs/cizim-*.svg` dosyalarına aktarıldı ve Adobe Illustrator'da açılarak kontrol edildi.
 - Logo SVG olarak çizildi ve Adobe Illustrator'da açılarak kontrol edildi. İlk sürüm yazı tipi adlarına bağlı olduğu için Illustrator yazı tipini değiştirdi ve harfler üst üste bindi; bu yüzden ikinci sürümde harfler doğrudan vektör şekil olarak çizildi (`src/main/resources/static/img/motolog-logo.svg`).
 - Photoshop, InDesign ve Canva kullanılmadı.
 
