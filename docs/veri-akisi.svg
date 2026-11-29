@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="Helvetica Neue, Arial, sans-serif">
+  <title>MotoLog istek ve veri akışı</title>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#141414"/></marker>
+    <marker id="okg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8A8679"/></marker>
+  </defs>
+  <rect width="760" height="520" fill="#FFFFFF"/>
+  <!-- sol sütun: katmanlar -->
+  <g font-size="11" fill="#141414">
+    <g transform="translate(20,20)">
+      <rect width="250" height="64" fill="#F2F0EA" stroke="#141414" stroke-width="1.5"/>
+      <text x="12" y="20" font-family="Menlo, monospace" font-size="10" fill="#B84516">00 — İSTEMCİ</text>
+      <text x="12" y="40" font-size="14" font-weight="700">Tarayıcı / curl</text>
+      <text x="12" y="56">index.html + app.js (fetch)</text>
+    </g>
+    <g transform="translate(20,124)">
+      <rect width="250" height="64" fill="#FFFFFF" stroke="#141414" stroke-width="1.5"/>
+      <rect width="6" height="64" fill="#D9541E"/>
+      <text x="16" y="20" font-family="Menlo, monospace" font-size="10" fill="#B84516">01 — CONTROLLER</text>
+      <text x="16" y="40" font-size="14" font-weight="700">MotorcycleController</text>
+      <text x="16" y="56">@RestController, @Valid, DTO</text>
+    </g>
+    <g transform="translate(20,228)">
+      <rect width="250" height="64" fill="#FFFFFF" stroke="#141414" stroke-width="1.5"/>
+      <rect width="6" height="64" fill="#D9541E"/>
+      <text x="16" y="20" font-family="Menlo, monospace" font-size="10" fill="#B84516">02 — SERVICE</text>
+      <text x="16" y="40" font-size="14" font-weight="700">MaintenanceService</text>
+      <text x="16" y="56">@Service, @Transactional, iş kuralı</text>
+    </g>
+    <g transform="translate(20,332)">
+      <rect width="250" height="64" fill="#FFFFFF" stroke="#141414" stroke-width="1.5"/>
+      <rect width="6" height="64" fill="#D9541E"/>
+      <text x="16" y="20" font-family="Menlo, monospace" font-size="10" fill="#B84516">03 — REPOSITORY</text>
+      <text x="16" y="40" font-size="14" font-weight="700">MaintenanceRecordRepository</text>
+      <text x="16" y="56">JpaRepository → Hibernate</text>
+    </g>
+    <g transform="translate(20,436)">
+      <rect width="250" height="64" fill="#141414"/>
+      <text x="12" y="20" font-family="Menlo, monospace" font-size="10" fill="#E8B08F">04 — VERİTABANI</text>
+      <text x="12" y="40" font-size="14" font-weight="700" fill="#FFFFFF">H2 (dosya modu)</text>
+      <text x="12" y="56" fill="#D8D4C8">data/motolog.mv.db</text>
+    </g>
+  </g>
+  <!-- istek okları (aşağı) ve yanıt okları (yukarı) -->
+  <g stroke-width="1.5" fill="none">
+    <line x1="120" y1="84" x2="120" y2="122" stroke="#141414" marker-end="url(#ok)"/>
+    <line x1="120" y1="188" x2="120" y2="226" stroke="#141414" marker-end="url(#ok)"/>
+    <line x1="120" y1="292" x2="120" y2="330" stroke="#141414" marker-end="url(#ok)"/>
+    <line x1="120" y1="396" x2="120" y2="434" stroke="#141414" marker-end="url(#ok)"/>
+    <line x1="170" y1="434" x2="170" y2="398" stroke="#8A8679" stroke-dasharray="4 3" marker-end="url(#okg)"/>
+    <line x1="170" y1="330" x2="170" y2="294" stroke="#8A8679" stroke-dasharray="4 3" marker-end="url(#okg)"/>
+    <line x1="170" y1="226" x2="170" y2="190" stroke="#8A8679" stroke-dasharray="4 3" marker-end="url(#okg)"/>
+    <line x1="170" y1="122" x2="170" y2="86" stroke="#8A8679" stroke-dasharray="4 3" marker-end="url(#okg)"/>
+  </g>
+  <g font-family="Menlo, monospace" font-size="9" fill="#141414">
+    <text x="62" y="108">istek</text><text x="176" y="108" fill="#6B675C">yanıt</text>
+  </g>
+  <!-- sağ sütun: örnek istek -->
+  <g font-size="11" fill="#141414">
+    <text x="300" y="32" font-family="Menlo, monospace" font-size="10" fill="#B84516">ÖRNEK: BAKIM KAYDI EKLEME</text>
+    <line x1="300" y1="40" x2="740" y2="40" stroke="#141414" stroke-width="2"/>
+    <text x="300" y="60" font-family="Menlo, monospace">POST /api/motorcycles/1/maintenance</text>
+    <text x="300" y="76" font-family="Menlo, monospace" fill="#4A4946">{"serviceDate":"2026-04-12","km":6100,</text>
+    <text x="300" y="90" font-family="Menlo, monospace" fill="#4A4946"> "category":"OIL","cost":1450.00, ...}</text>
+
+    <text x="300" y="146">JSON gövdesi MaintenanceRequest kaydına çevrilir.</text>
+    <text x="300" y="162">@Valid: negatif km/maliyet, ileri tarih → 400 + Türkçe mesaj</text>
+    <text x="300" y="178">Başarılıysa servise devredilir; yanıt 201 Created.</text>
+
+    <text x="300" y="250">Motosiklet bulunur (yoksa ResourceNotFoundException → 404).</text>
+    <text x="300" y="266">MaintenanceRecord oluşturulur; bakım km'si güncel km'den</text>
+    <text x="300" y="282">büyükse motosikletin kilometresi ilerletilir.</text>
+
+    <text x="300" y="354">save(record) → Hibernate INSERT üretir.</text>
+    <text x="300" y="370">Özet için: countByMotorcycleId, sumCostByMotorcycleId (JPQL),</text>
+    <text x="300" y="386">findFirstBy...OrderByServiceDateDescKmDesc</text>
+
+    <text x="300" y="458">Tablolar: motorcycles, maintenance_records</text>
+    <text x="300" y="474">Uygulama kapanınca veri dosyada kalır; yeniden</text>
+    <text x="300" y="490">açılışta aynı dosyadan okunur (kalıcılık).</text>
+  </g>
+  <g stroke="#C4BFB2" stroke-width="1">
+    <line x1="280" y1="156" x2="294" y2="156"/><line x1="280" y1="260" x2="294" y2="260"/>
+    <line x1="280" y1="364" x2="294" y2="364"/><line x1="280" y1="468" x2="294" y2="468"/>
+  </g>
+</svg>
