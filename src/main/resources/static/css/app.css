@@ -1,0 +1,499 @@
+/*
+ * MotoLog arayüz stilleri.
+ * Yön: teknik servis el kitabı + İsviçre tipografisi. Kare köşeler, ince çizgiler,
+ * numaralı bölümler, eşit genişlikli rakamlar. Marka rengi yalnızca vurgu olarak kullanılır.
+ */
+
+:root {
+    --paper: #F2F0EA;
+    --paper-2: #E7E3D8;
+    --paper-3: #FBFAF6;
+    --ink: #141414;
+    --ink-2: #4A4946;
+    --hair: #C4BFB2;
+    --danger: #A8261E;
+    --ok: #2C6633;
+
+    /* Tema değişkenleri — themes.js tarafından markaya göre değiştirilir */
+    --accent: #56616D;
+    --on-accent: #FFFFFF;
+    --accent-text: #4A545F;
+    --brand-tracking: 0.04em;
+    --brand-style: normal;
+
+    --font-display: "Avenir Next Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-mono: "SF Mono", ui-monospace, Menlo, Consolas, "Liberation Mono", monospace;
+
+    --gutter: 32px;
+    --rule: 2px solid var(--ink);
+    --hairline: 1px solid var(--hair);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 15px/1.5 var(--font-body);
+    font-variant-numeric: tabular-nums;
+}
+
+button, input, select { font: inherit; color: inherit; }
+
+.visually-hidden {
+    position: absolute !important;
+    width: 1px; height: 1px;
+    margin: -1px; padding: 0; border: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* ---------- Başlık ---------- */
+
+.masthead {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: end;
+    gap: 24px;
+    padding: 18px var(--gutter) 12px;
+    border-bottom: var(--rule);
+}
+
+.brandmark {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.wordmark {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: -0.01em;
+    line-height: 1;
+}
+
+.wordmark span {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 0;
+    margin-left: 2px;
+}
+
+.masthead-title {
+    margin: 0;
+    font-size: 13px;
+    color: var(--ink-2);
+    letter-spacing: 0.02em;
+}
+
+.masthead-meta {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.livery { height: 14px; background: var(--accent); }
+.livery svg { display: block; width: 100%; height: 14px; }
+
+/* ---------- Sayfa ızgarası ---------- */
+
+.sheet {
+    display: grid;
+    grid-template-columns: minmax(280px, 340px) 1fr;
+    min-height: calc(100vh - 160px);
+}
+
+.garage {
+    padding: 24px var(--gutter) 40px;
+    border-right: var(--rule);
+    background: var(--paper-3);
+}
+
+.workspace {
+    padding: 24px var(--gutter) 48px;
+    min-width: 0;
+}
+
+/* Numaralı bölüm etiketi: "01 GARAJ" */
+.section-label {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 36px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: var(--rule);
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.section-label > span:first-child {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    color: var(--accent-text);
+    letter-spacing: 0;
+}
+
+.garage .section-label:first-child,
+.plate .section-label { margin-top: 0; }
+
+/* ---------- Tablolar ---------- */
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+    padding: 8px 10px 8px 0;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: var(--hairline);
+}
+
+thead th {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-2);
+    border-bottom: 1px solid var(--ink);
+}
+
+.num { text-align: right; font-family: var(--font-mono); font-size: 13.5px; }
+th.num { font-size: 11px; }
+.nowrap { white-space: nowrap; }
+.muted { color: var(--ink-2); font-family: var(--font-mono); font-size: 12px; }
+
+.garage-table td { font-size: 13.5px; line-height: 1.35; }
+.garage-table .year { display: block; }
+.garage-table tbody tr { cursor: pointer; }
+.garage-table tbody tr:hover { background: var(--paper-2); }
+.garage-table tbody tr:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.garage-table tbody tr.is-active {
+    background: var(--ink);
+    color: var(--paper);
+}
+.garage-table tbody tr.is-active .muted { color: #BDB9AE; }
+.garage-table td:first-child { padding-left: 8px; }
+.garage-table th:first-child { padding-left: 8px; }
+
+.swatch {
+    display: inline-block;
+    width: 8px; height: 14px;
+    margin-right: 8px;
+    vertical-align: -2px;
+    transform: skewX(-12deg);
+}
+
+.empty-note {
+    margin: 12px 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--accent);
+    background: var(--paper-2);
+    font-size: 14px;
+}
+
+/* ---------- Aktif motosiklet levhası ---------- */
+
+.plate-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 16px;
+}
+
+.plate-head .section-label { flex: 1; }
+
+.plate-brand {
+    margin: 18px 0 0;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(44px, 7vw, 88px);
+    line-height: 0.9;
+    text-transform: uppercase;
+    letter-spacing: var(--brand-tracking);
+    font-style: var(--brand-style);
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+
+.plate-brand::after {
+    content: "";
+    display: block;
+    width: 96px;
+    height: 8px;
+    margin-top: 14px;
+    background: var(--accent);
+    transform: skewX(-20deg);
+    transform-origin: left;
+}
+
+.plate-model {
+    margin: 12px 0 0;
+    font-family: var(--font-mono);
+    font-size: 16px;
+    letter-spacing: 0.02em;
+}
+
+.drawing {
+    margin: 20px 0 0;
+    padding: 12px 0 8px;
+    border-top: var(--hairline);
+    border-bottom: var(--hairline);
+}
+
+.drawing figcaption {
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--ink-2);
+}
+
+.bike-svg { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto; }
+
+/* Çizim sınıfları (drawing.js) */
+.bike-svg .d-axis { stroke: var(--ink-2); stroke-width: 0.8; stroke-dasharray: 10 4 2 4; }
+.bike-svg .d-ground { stroke: var(--ink); stroke-width: 1; }
+.bike-svg .d-tire { fill: none; stroke: var(--ink); stroke-width: 9; }
+.bike-svg .d-rim { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+.bike-svg .d-spoke { stroke: var(--ink-2); stroke-width: 0.8; }
+.bike-svg .d-disc { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 3 2; }
+.bike-svg .d-hub { fill: var(--ink); }
+.bike-svg .d-frame { stroke: var(--ink); stroke-width: 7; stroke-linecap: round; }
+.bike-svg .d-fork { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.bike-svg .d-engine { fill: var(--paper-2); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.bike-svg .d-ink { fill: var(--ink); }
+.bike-svg .d-acc { fill: var(--accent); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.bike-svg .d-paper { fill: var(--paper-3); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.bike-svg .d-glass { fill: var(--paper-2); stroke: var(--ink); stroke-width: 1.5; opacity: 0.9; }
+.bike-svg .d-line { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.bike-svg .d-line-heavy { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.bike-svg .d-acc-line { fill: none; stroke: var(--on-accent); stroke-width: 3; }
+.bike-svg .d-hair { stroke: var(--ink); stroke-width: 1; }
+.bike-svg .d-dash { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 3; }
+.bike-svg .d-dim, .bike-svg .d-leader { fill: none; stroke: var(--ink); stroke-width: 1; }
+.bike-svg .d-arrow, .bike-svg .d-callout { fill: var(--ink); }
+.bike-svg .d-label { font: 600 10px var(--font-mono); letter-spacing: 0.12em; fill: var(--ink-2); }
+.bike-svg .d-note { font: 600 12px var(--font-mono); letter-spacing: 0.06em; fill: var(--ink); }
+
+.spec-table { margin-top: 0; }
+.spec-table th {
+    width: 45%;
+    font-weight: 400;
+    color: var(--ink-2);
+    padding-left: 0;
+}
+.spec-table td { font-family: var(--font-mono); text-align: right; font-size: 15px; }
+
+/* ---------- Özet ---------- */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0;
+    border-top: 1px solid var(--ink);
+}
+
+.summary > div {
+    padding: 12px 14px 14px 0;
+    border-bottom: var(--hairline);
+}
+
+.summary > div + div { padding-left: 14px; border-left: var(--hairline); }
+
+.summary dt {
+    font-size: 12px;
+    color: var(--ink-2);
+}
+
+.summary dd {
+    margin: 4px 0 0;
+    font-family: var(--font-mono);
+    font-size: clamp(18px, 2.2vw, 26px);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+/* ---------- Formlar ---------- */
+
+.form { margin-top: 28px; }
+
+.form-title {
+    margin: 0 0 12px;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; min-width: 0; }
+
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+label em { font-style: normal; font-family: var(--font-mono); font-weight: 400; color: var(--ink-2); }
+
+input, select {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid var(--ink);
+    border-radius: 0;
+    background: #FFFFFF;
+    font-size: 15px;
+}
+
+input[type="number"], input[type="date"] { font-family: var(--font-mono); font-size: 14px; }
+
+input:focus-visible, select:focus-visible, button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 1px;
+}
+
+.is-invalid { border-color: var(--danger); box-shadow: inset 4px 0 0 var(--danger); }
+
+.field-error { color: var(--danger); font-size: 12px; min-height: 0; }
+.field-error:empty { display: none; }
+
+.form-message { margin: 0 0 10px; font-size: 13px; color: var(--ok); min-height: 1em; }
+.form-message.is-error { color: var(--danger); }
+.form-message:empty { min-height: 0; margin: 0; }
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 12px;
+    margin-top: 0;
+}
+
+.field-wide { grid-column: 1 / -1; }
+
+.form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.form-actions .form-message { margin: 0 auto 0 0; }
+
+.btn {
+    min-height: 40px;
+    padding: 8px 18px;
+    border: 1px solid var(--ink);
+    border-radius: 0;
+    background: transparent;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.btn-primary {
+    background: var(--ink);
+    color: var(--paper);
+    box-shadow: inset 0 -4px 0 var(--accent);
+}
+
+.btn-primary:hover { background: #2A2A2A; }
+
+.garage .btn-primary { width: 100%; }
+
+.btn-quiet { font-size: 13px; padding: 6px 12px; min-height: 34px; }
+.btn-quiet:hover { background: var(--paper-2); }
+
+.link-btn {
+    padding: 2px 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.link-btn + .link-btn { margin-left: 12px; }
+.link-btn.danger { color: var(--danger); }
+
+/* ---------- Servis geçmişi ---------- */
+
+/* position: relative, içteki gizli etiketlerin kutudan taşıp sayfayı genişletmesini önler */
+.table-scroll { position: relative; overflow-x: auto; }
+
+.log-table { min-width: 560px; }
+.log-table td { padding-top: 10px; padding-bottom: 10px; }
+.log-table .desc { color: var(--ink-2); max-width: 280px; }
+.log-table .actions { text-align: right; padding-right: 0; }
+.log-table tr.is-editing { background: var(--paper-2); }
+
+.tag {
+    display: inline-block;
+    padding: 1px 8px;
+    border: 1px solid var(--ink);
+    font-size: 12px;
+    white-space: nowrap;
+    box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.no-bike-text { max-width: 52ch; font-size: 16px; }
+
+/* ---------- Alt bilgi ---------- */
+
+.colophon {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    padding: 16px var(--gutter) 24px;
+    border-top: var(--rule);
+    font-size: 12px;
+    color: var(--ink-2);
+}
+
+.colophon p { margin: 0; }
+
+/* ---------- Duyarlı yerleşim ---------- */
+
+@media (max-width: 1100px) {
+    .sheet { grid-template-columns: 280px 1fr; }
+    :root { --gutter: 24px; }
+    .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .summary > div:nth-child(3) { padding-left: 0; border-left: 0; }
+}
+
+@media (max-width: 860px) {
+    :root { --gutter: 16px; }
+    .masthead { grid-template-columns: 1fr auto; }
+    .masthead-title { grid-column: 1 / -1; order: 3; }
+    .sheet { grid-template-columns: 1fr; }
+    .garage { border-right: 0; border-bottom: var(--rule); }
+    .workspace { order: -1; }
+    .colophon { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+    .meta-extra { display: none; }
+    .masthead-meta { white-space: nowrap; }
+    .form-grid { grid-template-columns: 1fr; }
+    .field-row { grid-template-columns: 1fr; }
+    .summary { grid-template-columns: 1fr 1fr; }
+    .plate-head { flex-direction: column; align-items: stretch; }
+    .plate-head .btn-quiet { align-self: flex-end; }
+    .form-actions { flex-wrap: wrap; }
+    .form-actions .btn { flex: 1; }
+}

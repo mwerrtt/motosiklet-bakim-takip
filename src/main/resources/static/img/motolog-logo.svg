@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 64" width="312" height="64">
+  <title>MotoLog logo</title>
+  <!-- v2: harfler yazı tipine bağlı değil, özgün çizim (Illustrator yazı tipi uyarısından sonra) -->
+  <g fill="#141414">
+    <polygon points="32,2 59,17.5 59,46.5 32,62 5,46.5 5,17.5"/>
+  </g>
+  <g fill="none" stroke="#F2F0EA" stroke-width="2.2"><polygon points="32,10 52,21.5 52,42.5 32,54 12,42.5 12,21.5"/></g>
+  <g fill="#F2F0EA">
+    <rect x="19" y="23.5" width="26" height="4"/><rect x="19" y="30.5" width="18" height="4"/>
+    <rect x="19" y="37.5" width="21" height="4"/><polygon points="41,30.5 48,30.5 44.5,34.5"/>
+  </g>
+  <g fill="#141414" fill-rule="evenodd">
+    <path d="M78 52 V12 H87 L95 30 L103 12 H112 V52 H104 V28 L97 44 H93 L86 28 V52 Z"/>
+    <path d="M127 12 H137 A9 9 0 0 1 146 21 V43 A9 9 0 0 1 137 52 H127 A9 9 0 0 1 118 43 V21 A9 9 0 0 1 127 12 Z M130 20 A4 4 0 0 0 126 24 V40 A4 4 0 0 0 130 44 H134 A4 4 0 0 0 138 40 V24 A4 4 0 0 0 134 20 Z"/>
+    <path d="M151 12 H177 V20 H168 V52 H160 V20 H151 Z"/>
+    <path d="M191 12 H201 A9 9 0 0 1 210 21 V43 A9 9 0 0 1 201 52 H191 A9 9 0 0 1 182 43 V21 A9 9 0 0 1 191 12 Z M194 20 A4 4 0 0 0 190 24 V40 A4 4 0 0 0 194 44 H198 A4 4 0 0 0 202 40 V24 A4 4 0 0 0 198 20 Z"/>
+  </g>
+  <g fill="none" stroke="#141414" stroke-width="3.6" stroke-linejoin="miter" stroke-linecap="square">
+    <polyline points="224,15 224,50 241,50"/>
+    <rect x="250" y="15" width="21" height="35" rx="6"/>
+    <path d="M300 22 Q300 15 293 15 H287 Q280 15 280 22 V43 Q280 50 287 50 H293 Q300 50 300 43 V34 H291"/>
+  </g>
+</svg>
