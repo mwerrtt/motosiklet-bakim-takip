@@ -82,22 +82,25 @@
                     <h2 class="section-label"><span>02</span> Aktif motosiklet</h2>
                     <button type="button" class="btn btn-quiet" id="delete-bike">Motosikleti sil</button>
                 </div>
-                <p class="plate-brand" id="bike-brand"></p>
-                <p class="plate-model" id="bike-model"></p>
-
-                <figure class="drawing">
-                    <div id="bike-drawing"></div>
-                    <figcaption>Şekil — <span id="drawing-type"></span> şematik görünüm. Gerçek modeli birebir temsil etmez.</figcaption>
-                </figure>
-
-                <table class="spec-table">
-                    <caption class="visually-hidden">Motosiklet teknik bilgileri</caption>
-                    <tbody>
-                    <tr><th scope="row">Model yılı</th><td id="spec-year"></td></tr>
-                    <tr><th scope="row">Motor hacmi</th><td id="spec-cc"></td></tr>
-                    <tr><th scope="row">Güncel kilometre</th><td id="spec-km"></td></tr>
-                    </tbody>
-                </table>
+                <div class="plate-grid">
+                    <div class="plate-info">
+                        <p class="plate-brand" id="bike-brand"></p>
+                        <p class="plate-model" id="bike-model"></p>
+                        <table class="spec-table">
+                            <caption class="visually-hidden">Motosiklet bilgileri</caption>
+                            <tbody>
+                            <tr><th scope="row">Model yılı</th><td id="spec-year"></td></tr>
+                            <tr><th scope="row">Motor hacmi</th><td id="spec-cc"></td></tr>
+                            <tr><th scope="row">Güncel kilometre</th><td id="spec-km"></td></tr>
+                            </tbody>
+                        </table>
+                        <p class="spec-note">Değerler kullanıcı tarafından girilmiştir; üretici teknik verisi değildir.</p>
+                    </div>
+                    <figure class="drawing">
+                        <div id="bike-drawing"></div>
+                        <figcaption>Şekil — <span id="drawing-type"></span> gövde tipi, şematik sol yan görünüş. Gerçek modeli temsil etmez.</figcaption>
+                    </figure>
+                </div>
             </div>
 
             <h2 class="section-label" id="ozet"><span>03</span> Bakım özeti</h2>
