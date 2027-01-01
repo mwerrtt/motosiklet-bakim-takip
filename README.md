@@ -1,6 +1,18 @@
-# MotoLog — Motosiklet Bakım ve Servis Takip Sistemi
+<p align="center"><img src="docs/kapak.svg" width="100%" alt="MotoLog: Motosikletinin servis defteri / A service log built with Spring Boot"></p>
 
-Spring Boot ile geliştirilmiş motosiklet bakım ve servis takip uygulaması. İzmir Ekonomi Üniversitesi Bilgisayar Programcılığı programındaki Spring Boot ödevi için hazırlanmış bir öğrenci projesidir.
+<p align="center">
+  <img src="https://img.shields.io/badge/Java_21-0a0f24?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21">
+  <img src="https://img.shields.io/badge/Spring_Boot_4.2-0a0f24?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4.2">
+  <img src="https://img.shields.io/badge/H2-0a0f24?style=flat-square&logo=h2database&logoColor=white" alt="H2">
+  <img src="https://img.shields.io/badge/JavaScript-0a0f24?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/JUnit_6-0a0f24?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 6">
+</p>
+
+<p align="center">
+  <a href="#özellikler">Özellikler</a> · <a href="#ekran-görüntüleri">Ekran görüntüleri</a> · <a href="#çalıştırma">Çalıştırma</a> · <a href="#rest-api">REST API</a> · <a href="#mimari">Mimari</a> · <a href="#testler">Testler</a>
+</p>
+
+**MotoLog, Motosiklet Bakım ve Servis Takip Sistemi.** Spring Boot ile geliştirilmiş motosiklet bakım ve servis takip uygulaması. İzmir Ekonomi Üniversitesi Bilgisayar Programcılığı programındaki Spring Boot ödevi için hazırlanmış bir öğrenci projesidir.
 
 Uygulamada garajdaki motosikletler kaydedilir, her motosiklet için bakım geçmişi tutulur ve bakım sayısı, toplam maliyet, son bakım tarihi ile son bakım kilometresi kayıtlardan hesaplanır. Veriler dosya tabanlı H2 veritabanında saklandığı için uygulama kapatılıp açıldığında kaybolmaz.
 
@@ -18,22 +30,20 @@ Uygulamada garajdaki motosikletler kaydedilir, her motosiklet için bakım geçm
 - Seçim tarayıcıda hatırlanır; `/?motosiklet=3` adresiyle doğrudan bir motosiklet açılabilir
 - Arayüz ve REST API aynı veri kaynağını kullanır
 
-## Teknolojiler
+## Ekran görüntüleri
 
-| Bileşen | Sürüm |
-|---|---|
-| Java (OpenJDK) | 21 |
-| Spring Boot | 4.2.0 |
-| Spring Framework | 7.1.0 |
-| Spring Web MVC + gömülü Tomcat | Tomcat 11.0.27 |
-| Spring Data JPA + Hibernate | Hibernate 7.4.15 |
-| H2 Database (dosya modu) | 2.5.252 |
-| Bean Validation (Hibernate Validator) | 9.1.6 |
-| Maven Wrapper | Maven 3.10.2 |
-| Arayüz | HTML, CSS, Vanilla JavaScript |
-| Test | JUnit 6, Spring Boot Test, MockMvc |
+<table>
+<tr>
+<td width="72%" valign="top"><img src="docs/ekran-goruntuleri/tema-bmw.jpg" width="100%" alt="BMW teması"><br><b>Marka teması</b> (BMW Motorrad, adventure)<br><br><img src="docs/ekran-goruntuleri/tema-husqvarna.jpg" width="100%" alt="Husqvarna teması"><br><b>Marka teması</b> (Husqvarna, enduro)</td>
+<td width="28%" valign="top"><img src="docs/ekran-goruntuleri/mobil-ducati.png" width="100%" alt="Mobil"><br><b>Mobil</b> (390 px)</td>
+</tr>
+</table>
 
-Sürümler `./mvnw dependency:tree` çıktısından alınmıştır.
+BMW Motorrad ve Husqvarna görüntülerindeki kayıtlar «Örnek kayıt» adıyla girilmiş örnek verilerdir. Motor hacmi ve kilometre değerleri kullanıcı girişidir, üretici teknik verisi değildir.
+
+Şematik çizimler (beş gövde tipi): [naked](docs/cizim-naked.svg) · [spor](docs/cizim-sport.svg) · [adventure](docs/cizim-adventure.svg) · [enduro](docs/cizim-enduro.svg) · [klasik](docs/cizim-classic.svg)
+
+Veri akışı: [docs/veri-akisi.svg](docs/veri-akisi.svg) · Veritabanı tabloları: [docs/er-diyagrami.svg](docs/er-diyagrami.svg)
 
 ## Kurulum
 
@@ -112,7 +122,8 @@ H2           data/motolog.mv.db
 
 Hatalar `GlobalExceptionHandler` içinde ortak bir JSON gövdesine (`ApiError`) çevrilir.
 
-Paketler:
+<details>
+<summary><b>Paketler</b></summary>
 
 - `model`: JPA varlıkları (`Motorcycle`, `MaintenanceRecord`) ve enumlar (`Brand`, `MaintenanceCategory`)
 - `dto`: istek ve yanıt kayıtları; varlıklar doğrudan dışarı verilmez
@@ -120,6 +131,25 @@ Paketler:
 - `service`: iş kuralları
 - `controller`: REST uç noktaları
 - `exception`: özel istisnalar ve merkezi hata yönetimi
+
+</details>
+
+## Teknolojiler
+
+| Bileşen | Sürüm |
+|---|---|
+| Java (OpenJDK) | 21 |
+| Spring Boot | 4.2.0 |
+| Spring Framework | 7.1.0 |
+| Spring Web MVC + gömülü Tomcat | Tomcat 11.0.27 |
+| Spring Data JPA + Hibernate | Hibernate 7.4.15 |
+| H2 Database (dosya modu) | 2.5.252 |
+| Bean Validation (Hibernate Validator) | 9.1.6 |
+| Maven Wrapper | Maven 3.10.2 |
+| Arayüz | HTML, CSS, Vanilla JavaScript |
+| Test | JUnit 6, Spring Boot Test, MockMvc |
+
+Sürümler `./mvnw dependency:tree` çıktısından alınmıştır.
 
 ## Testler
 
@@ -134,18 +164,6 @@ Paketler:
 - `PersistenceRestartTest`: geçici klasörde dosya tabanlı veritabanı ile uygulamayı iki kez başlatıp verinin korunduğunu doğrular
 - `StaticUiTest`: arayüz dosyalarının sunulması
 - `MotoLogApplicationTests`: uygulama bağlamının yüklenmesi
-
-## Ekran görüntüleri
-
-| Marka teması (BMW Motorrad, adventure) | Marka teması (Husqvarna, enduro) | Mobil (390 px) |
-|---|---|---|
-| ![BMW teması](docs/ekran-goruntuleri/tema-bmw.jpg) | ![Husqvarna teması](docs/ekran-goruntuleri/tema-husqvarna.jpg) | ![Mobil](docs/ekran-goruntuleri/mobil-ducati.png) |
-
-BMW Motorrad ve Husqvarna görüntülerindeki kayıtlar «Örnek kayıt» adıyla girilmiş örnek verilerdir. Motor hacmi ve kilometre değerleri kullanıcı girişidir, üretici teknik verisi değildir.
-
-Şematik çizimler (beş gövde tipi): [naked](docs/cizim-naked.svg) · [spor](docs/cizim-sport.svg) · [adventure](docs/cizim-adventure.svg) · [enduro](docs/cizim-enduro.svg) · [klasik](docs/cizim-classic.svg)
-
-Veri akışı: [docs/veri-akisi.svg](docs/veri-akisi.svg) · Veritabanı tabloları: [docs/er-diyagrami.svg](docs/er-diyagrami.svg)
 
 ## Tasarım
 
